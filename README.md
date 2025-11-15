@@ -11,8 +11,8 @@
 
 ### 👨‍💻 About Me
 
-- 🌱 I’m currently learning **TypeScript & Advanced MERN**
-- 💬 Ask me about **React, JavaScript, MongoDB, Express**
+- 🌱 I’m currently learning **Advence Node,Express & SQL**
+- 💬 Ask me about **React, JavaScript, MongoDB, Express,TypeScript**
 - 📧 Reach me at: **imtiazsamir416@gmail.com**
 - 🔗 Connect with me:  
   <a href="https://www.linkedin.com/in/imtiaz-samir-073a07332/" target="_blank">
